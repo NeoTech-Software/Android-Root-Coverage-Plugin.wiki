@@ -1,1 +1,1 @@
-Welcome to the Android-Root-Coverage-Plugin wiki!
+Welcome to the Android-Root-Coverage-Plugin wiki, currently this wiki is only used to [track known code coverage bugs in the Android and JaCoCo Gradle plugins](https://github.com/NeoTech-Software/Android-Root-Coverage-Plugin/wiki/Known-Android-Gradle-Plugin-code-coverage-issues).
