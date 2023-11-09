@@ -6,3 +6,8 @@ On this page those issues can be easily tracked, if you ever run into an issue, 
 * **AGP 7.1.2-7.3.0-beta01:** https://issuetracker.google.com/issues/222338458
 * **AGP <= 3.4.0-alpha05:** https://issuetracker.google.com/issues/110763361
 * **AGP <= 3.4.0-alpha05:** https://issuetracker.google.com/issues/109771903
+
+
+**AGP version uncertain:**
+* https://issuetracker.google.com/issues/126258801 (see: #83)
+* https://issuetracker.google.com/issues/123987001 (see: #83)
