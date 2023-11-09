@@ -10,5 +10,7 @@ On this page those issues can be easily tracked, if you ever run into an issue, 
 
 
 **AGP version uncertain:**
-* https://issuetracker.google.com/issues/126258801 (see: #83)
-* https://issuetracker.google.com/issues/123987001 (see: #83)
+
+**Test Orchestrator with clearPackageData (see [#83](https://github.com/NeoTech-Software/Android-Root-Coverage-Plugin/issues/83)):**
+* https://issuetracker.google.com/issues/126258801
+* https://issuetracker.google.com/issues/123987001
