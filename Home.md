@@ -1,1 +1,6 @@
-Welcome to the Android-Root-Coverage-Plugin wiki, currently this wiki is only used to [track known code coverage bugs in the Android and JaCoCo Gradle plugins](https://github.com/NeoTech-Software/Android-Root-Coverage-Plugin/wiki/Known-Android-Gradle-Plugin-code-coverage-issues).
+Welcome to the Android-Root-Coverage-Plugin wiki, here are some quick links to get you started:
+
+
+- [Setup, configuration and how-to-use, can be found in the readme.](https://github.com/NeoTech-Software/Android-Root-Coverage-Plugin#1-setup)
+- [Known bugs in Android Gradle Plugin that prevent coverage from working](https://github.com/NeoTech-Software/Android-Root-Coverage-Plugin/wiki/Known-Android-Gradle-Plugin-code-coverage-issues)
+
